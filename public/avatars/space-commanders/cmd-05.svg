@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Commodore Astrid Holm">
+
+  <defs>
+    <radialGradient id="bg" cx="140%" cy="79%" r="85%">
+      <stop offset="0%" stop-color="#1b3852"/>
+      <stop offset="100%" stop-color="#09141f"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#73f2ff" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#eef9ff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#09141f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#73f2ff" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#eef9ff" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#73f2ff" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="visorG" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#eef9ff"/>
+      <stop offset="55%" stop-color="#73f2ff"/>
+      <stop offset="100%" stop-color="#09141f"/>
+    </linearGradient>
+    <linearGradient id="bodyG" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#4c6780"/>
+      <stop offset="100%" stop-color="#1b3852"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="28" fill="url(#bg)"/>
+  <circle cx="128" cy="122" r="106" fill="url(#halo)"/>
+  <circle cx="95.2" cy="42.1" r="1.99" fill="#73f2ff" opacity="0.26"/><circle cx="39.8" cy="181.8" r="0.73" fill="#e9f7ff" opacity="0.84"/><circle cx="158.0" cy="174.7" r="1.59" fill="#e9f7ff" opacity="0.58"/><circle cx="210.9" cy="89.1" r="1.16" fill="#e9f7ff" opacity="0.80"/><circle cx="123.8" cy="64.0" r="1.98" fill="#e9f7ff" opacity="0.69"/><circle cx="98.1" cy="26.7" r="0.67" fill="#73f2ff" opacity="0.89"/><circle cx="235.8" cy="197.1" r="1.75" fill="#e9f7ff" opacity="0.77"/><circle cx="70.0" cy="126.0" r="0.82" fill="#e9f7ff" opacity="0.45"/><circle cx="80.2" cy="140.8" r="1.79" fill="#e9f7ff" opacity="0.25"/><circle cx="134.5" cy="190.8" r="1.26" fill="#e9f7ff" opacity="0.65"/><circle cx="67.6" cy="61.8" r="1.09" fill="#73f2ff" opacity="0.64"/><circle cx="238.9" cy="35.6" r="1.42" fill="#e9f7ff" opacity="0.84"/><circle cx="202.6" cy="169.3" r="0.71" fill="#e9f7ff" opacity="0.89"/><circle cx="177.6" cy="26.7" r="1.93" fill="#e9f7ff" opacity="0.45"/><circle cx="86.1" cy="169.0" r="1.92" fill="#e9f7ff" opacity="0.29"/><circle cx="36.4" cy="114.6" r="1.49" fill="#73f2ff" opacity="0.58"/><circle cx="150.1" cy="58.8" r="1.24" fill="#e9f7ff" opacity="0.45"/><circle cx="14.1" cy="18.3" r="1.99" fill="#e9f7ff" opacity="0.81"/>
+  <circle cx="128" cy="128" r="112" fill="none" stroke="#73f2ff" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 7"/>
+  
+<path d="M36 256 L54 186 L96 172 L160 172 L202 186 L220 256 Z" fill="#4c6780" stroke="#73f2ff" stroke-width="2.2"/><path d="M128 176 L128 256" stroke="#73f2ff" stroke-width="2.5"/><rect x="56" y="182" width="34" height="12" rx="4" fill="#73f2ff"/><rect x="166" y="182" width="34" height="12" rx="4" fill="#73f2ff"/><path d="M84 184 Q128 202 172 184" fill="none" stroke="#eef9ff" stroke-width="4"/><circle cx="84" cy="184" r="6" fill="#73f2ff"/><circle cx="172" cy="184" r="6" fill="#73f2ff"/><circle cx="152" cy="214" r="3" fill="#73f2ff"/><circle cx="162" cy="214" r="3" fill="#73f2ff"/><circle cx="172" cy="214" r="3" fill="#73f2ff"/><path d="M88 106 C88 68 106 58 128 58 C150 58 168 68 168 106 L160 156 L128 174 L96 156 Z" fill="#1b3852" stroke="#eef9ff" stroke-width="1.8"/><path d="M98 112 H118 M138 112 H158" stroke="#73f2ff" stroke-width="3" stroke-linecap="round"/><path d="M116 144 H140" stroke="#eef9ff" stroke-width="2.4" stroke-linecap="round"/><path d="M72 184 L82 142 L100 174 M184 184 L174 142 L156 174" fill="none" stroke="#73f2ff" stroke-width="3.5"/>
+<rect x="3" y="3" width="250" height="250" rx="26" fill="none" stroke="url(#rim)" stroke-width="2.4"/>
+</svg>

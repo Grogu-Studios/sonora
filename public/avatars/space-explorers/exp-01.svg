@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Lyra Vance">
+
+  <defs>
+    <radialGradient id="bg" cx="103%" cy="129%" r="85%">
+      <stop offset="0%" stop-color="#4e2b11"/>
+      <stop offset="100%" stop-color="#1d1108"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#43c9e9" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#ffcf70" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#1d1108" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#43c9e9" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#ffcf70" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#43c9e9" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="visorG" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#ffcf70"/>
+      <stop offset="55%" stop-color="#43c9e9"/>
+      <stop offset="100%" stop-color="#1d1108"/>
+    </linearGradient>
+    <linearGradient id="bodyG" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#d99b66"/>
+      <stop offset="100%" stop-color="#4e2b11"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="28" fill="url(#bg)"/>
+  <circle cx="128" cy="122" r="106" fill="url(#halo)"/>
+  <circle cx="150.3" cy="14.7" r="0.85" fill="#43c9e9" opacity="0.58"/><circle cx="58.3" cy="68.5" r="1.27" fill="#e9f7ff" opacity="0.38"/><circle cx="30.8" cy="176.4" r="1.60" fill="#e9f7ff" opacity="0.33"/><circle cx="69.1" cy="41.3" r="1.27" fill="#e9f7ff" opacity="0.42"/><circle cx="91.6" cy="12.8" r="0.70" fill="#e9f7ff" opacity="0.63"/><circle cx="81.2" cy="154.8" r="1.58" fill="#43c9e9" opacity="0.54"/><circle cx="135.0" cy="77.8" r="1.26" fill="#e9f7ff" opacity="0.79"/><circle cx="216.5" cy="73.9" r="0.62" fill="#e9f7ff" opacity="0.41"/><circle cx="165.6" cy="149.9" r="1.74" fill="#e9f7ff" opacity="0.71"/><circle cx="115.6" cy="60.0" r="1.12" fill="#e9f7ff" opacity="0.85"/><circle cx="129.5" cy="68.2" r="1.83" fill="#43c9e9" opacity="0.74"/><circle cx="19.3" cy="127.8" r="0.63" fill="#e9f7ff" opacity="0.62"/><circle cx="132.3" cy="153.0" r="0.68" fill="#e9f7ff" opacity="0.27"/><circle cx="238.9" cy="114.7" r="1.03" fill="#e9f7ff" opacity="0.54"/><circle cx="207.4" cy="70.4" r="1.60" fill="#e9f7ff" opacity="0.62"/><circle cx="178.6" cy="95.6" r="0.69" fill="#43c9e9" opacity="0.75"/><circle cx="99.5" cy="131.6" r="0.71" fill="#e9f7ff" opacity="0.80"/><circle cx="155.4" cy="191.8" r="1.28" fill="#e9f7ff" opacity="0.68"/>
+  <circle cx="128" cy="128" r="112" fill="none" stroke="#43c9e9" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 7"/>
+  
+<path d="M34 256 C44 190 76 174 128 174 C180 174 212 190 222 256 Z" fill="url(#bodyG)" stroke="#43c9e9" stroke-opacity="0.45" stroke-width="2"/><path d="M62 152 C58 84 82 48 128 48 C174 48 198 84 194 152 L176 184 L80 184 Z" fill="#d99b66" stroke="#43c9e9" stroke-width="2"/><ellipse cx="128" cy="122" rx="44" ry="50" fill="#1d1108" stroke="#4e2b11" stroke-width="2"/><circle cx="108" cy="110" r="16" fill="url(#visorG)" stroke="#ffcf70" stroke-width="3"/><circle cx="148" cy="110" r="16" fill="url(#visorG)" stroke="#ffcf70" stroke-width="3"/><line x1="124" y1="110" x2="132" y2="110" stroke="#43c9e9" stroke-width="4"/><circle cx="104" cy="105" r="4" fill="#fff" opacity="0.55"/><circle cx="144" cy="105" r="4" fill="#fff" opacity="0.55"/><path d="M96 138 L128 132 L160 138 L154 166 L128 176 L102 166 Z" fill="#4e2b11" stroke="#43c9e9" stroke-width="2"/><line x1="112" y1="150" x2="144" y2="150" stroke="#ffcf70" stroke-width="2"/><line x1="116" y1="158" x2="140" y2="158" stroke="#43c9e9" stroke-width="2"/><line x1="196" y1="196" x2="210" y2="62" stroke="#43c9e9" stroke-width="3"/><circle cx="210" cy="58" r="5" fill="#ffcf70"/>
+<rect x="3" y="3" width="250" height="250" rx="26" fill="none" stroke="url(#rim)" stroke-width="2.4"/>
+</svg>

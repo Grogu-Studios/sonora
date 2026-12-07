@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Ronan Kestrel">
+
+  <defs>
+    <radialGradient id="bg" cx="130%" cy="113%" r="85%">
+      <stop offset="0%" stop-color="#133a5c"/>
+      <stop offset="100%" stop-color="#061524"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#5be8ff" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#a3f7ff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#061524" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5be8ff" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#a3f7ff" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#5be8ff" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="visorG" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#a3f7ff"/>
+      <stop offset="55%" stop-color="#5be8ff"/>
+      <stop offset="100%" stop-color="#061524"/>
+    </linearGradient>
+    <linearGradient id="bodyG" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#c8e1f0"/>
+      <stop offset="100%" stop-color="#133a5c"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="28" fill="url(#bg)"/>
+  <circle cx="128" cy="122" r="106" fill="url(#halo)"/>
+  <circle cx="62.4" cy="136.6" r="1.63" fill="#5be8ff" opacity="0.88"/><circle cx="22.9" cy="97.1" r="1.70" fill="#e9f7ff" opacity="0.39"/><circle cx="45.7" cy="140.5" r="1.85" fill="#e9f7ff" opacity="0.33"/><circle cx="66.8" cy="96.5" r="1.41" fill="#e9f7ff" opacity="0.60"/><circle cx="106.9" cy="33.3" r="1.37" fill="#e9f7ff" opacity="0.35"/><circle cx="165.7" cy="36.7" r="1.92" fill="#5be8ff" opacity="0.43"/><circle cx="68.0" cy="126.3" r="1.20" fill="#e9f7ff" opacity="0.28"/><circle cx="176.4" cy="192.3" r="0.93" fill="#e9f7ff" opacity="0.45"/><circle cx="234.6" cy="75.6" r="1.28" fill="#e9f7ff" opacity="0.58"/><circle cx="159.2" cy="148.9" r="0.99" fill="#e9f7ff" opacity="0.87"/><circle cx="157.7" cy="147.3" r="1.35" fill="#5be8ff" opacity="0.39"/><circle cx="162.8" cy="121.2" r="1.36" fill="#e9f7ff" opacity="0.80"/><circle cx="21.6" cy="24.2" r="1.39" fill="#e9f7ff" opacity="0.58"/><circle cx="81.4" cy="194.0" r="0.84" fill="#e9f7ff" opacity="0.35"/><circle cx="14.7" cy="94.9" r="1.92" fill="#e9f7ff" opacity="0.82"/><circle cx="48.5" cy="143.9" r="1.78" fill="#5be8ff" opacity="0.64"/><circle cx="237.9" cy="94.1" r="1.16" fill="#e9f7ff" opacity="0.76"/><circle cx="207.3" cy="33.5" r="1.16" fill="#e9f7ff" opacity="0.75"/>
+  <circle cx="128" cy="128" r="112" fill="none" stroke="#5be8ff" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 7"/>
+  
+<path d="M34 256 C44 190 76 174 128 174 C180 174 212 190 222 256 Z" fill="url(#bodyG)" stroke="#5be8ff" stroke-opacity="0.45" stroke-width="2"/><ellipse cx="128" cy="116" rx="68" ry="70" fill="#a3f7ff" fill-opacity="0.22" stroke="#a3f7ff" stroke-width="3" stroke-dasharray="6 4"/><circle cx="128" cy="116" r="56" fill="#c8e1f0" stroke="#5be8ff" stroke-width="2"/><ellipse cx="128" cy="122" rx="44" ry="50" fill="#061524" stroke="#133a5c" stroke-width="2"/><path d="M86 104 Q128 94 170 104 L164 128 Q128 134 92 128 Z" fill="url(#visorG)" stroke="#a3f7ff" stroke-width="2"/><path d="M98 110 Q128 104 158 110" fill="none" stroke="#fff" stroke-width="2.5" opacity="0.45"/><path d="M96 138 L128 132 L160 138 L154 166 L128 176 L102 166 Z" fill="#133a5c" stroke="#5be8ff" stroke-width="2"/><line x1="112" y1="150" x2="144" y2="150" stroke="#a3f7ff" stroke-width="2"/><line x1="116" y1="158" x2="140" y2="158" stroke="#5be8ff" stroke-width="2"/>
+<rect x="3" y="3" width="250" height="250" rx="26" fill="none" stroke="url(#rim)" stroke-width="2.4"/>
+</svg>

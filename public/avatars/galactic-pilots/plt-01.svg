@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Ace Meridian">
+
+  <defs>
+    <radialGradient id="bg" cx="113%" cy="117%" r="85%">
+      <stop offset="0%" stop-color="#422510"/>
+      <stop offset="100%" stop-color="#170e07"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#ffae3b" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#43c9e9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#170e07" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffae3b" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#43c9e9" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#ffae3b" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="visorG" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#43c9e9"/>
+      <stop offset="55%" stop-color="#ffae3b"/>
+      <stop offset="100%" stop-color="#170e07"/>
+    </linearGradient>
+    <linearGradient id="bodyG" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#d8dee4"/>
+      <stop offset="100%" stop-color="#422510"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="28" fill="url(#bg)"/>
+  <circle cx="128" cy="122" r="106" fill="url(#halo)"/>
+  <circle cx="212.6" cy="162.5" r="1.05" fill="#ffae3b" opacity="0.44"/><circle cx="222.1" cy="92.5" r="0.72" fill="#e9f7ff" opacity="0.30"/><circle cx="222.3" cy="191.8" r="1.93" fill="#e9f7ff" opacity="0.56"/><circle cx="235.4" cy="169.3" r="0.79" fill="#e9f7ff" opacity="0.36"/><circle cx="170.9" cy="122.6" r="1.06" fill="#e9f7ff" opacity="0.28"/><circle cx="144.7" cy="181.0" r="0.67" fill="#ffae3b" opacity="0.77"/><circle cx="85.7" cy="61.1" r="1.48" fill="#e9f7ff" opacity="0.42"/><circle cx="68.2" cy="179.3" r="0.82" fill="#e9f7ff" opacity="0.55"/><circle cx="84.1" cy="118.5" r="1.91" fill="#e9f7ff" opacity="0.33"/><circle cx="112.5" cy="177.5" r="1.02" fill="#e9f7ff" opacity="0.44"/><circle cx="13.8" cy="185.4" r="1.80" fill="#ffae3b" opacity="0.28"/><circle cx="221.9" cy="74.3" r="1.34" fill="#e9f7ff" opacity="0.72"/><circle cx="92.4" cy="98.7" r="1.86" fill="#e9f7ff" opacity="0.90"/><circle cx="101.6" cy="158.5" r="1.61" fill="#e9f7ff" opacity="0.70"/><circle cx="229.0" cy="10.1" r="1.60" fill="#e9f7ff" opacity="0.44"/><circle cx="140.2" cy="106.3" r="1.85" fill="#ffae3b" opacity="0.55"/><circle cx="112.6" cy="196.2" r="0.72" fill="#e9f7ff" opacity="0.88"/><circle cx="85.6" cy="79.4" r="1.18" fill="#e9f7ff" opacity="0.89"/>
+  <circle cx="128" cy="128" r="112" fill="none" stroke="#ffae3b" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 7"/>
+  
+<path d="M36 256 L56 188 L128 176 L200 188 L220 256 Z" fill="#422510" stroke="#ffae3b" stroke-width="2"/><path d="M96 180 L128 228 L160 180" fill="none" stroke="#43c9e9" stroke-width="3.5"/><path d="M84 182 Q128 198 172 182 L162 204 Q128 214 94 204 Z" fill="#d8dee4" opacity="0.9"/><path d="M68 124 C66 70 92 48 128 48 C164 48 190 70 188 124 L174 168 L82 168 Z" fill="url(#bodyG)" stroke="#ffae3b" stroke-width="2.2"/><path d="M118 48 L138 48 L134 94 L122 94 Z" fill="#ffae3b"/><path d="M128 58 L142 74 L128 68 L114 74 Z" fill="#43c9e9"/><path d="M78 96 Q128 84 178 96 L172 134 Q128 144 84 134 Z" fill="url(#visorG)" stroke="#43c9e9" stroke-width="2.2"/><path d="M92 104 Q128 96 164 104" fill="none" stroke="#fff" stroke-width="3" opacity="0.45"/><polygon points="104,136 152,136 144,174 112,174" fill="#170e07" stroke="#ffae3b" stroke-width="2"/><path d="M128 174 C128 202 152 214 162 256" fill="none" stroke="#ffae3b" stroke-width="9" stroke-dasharray="6 4"/><path d="M72 224 L92 218 L88 228 L72 224 Z M184 224 L164 218 L168 228 L184 224 Z" fill="#ffae3b"/>
+<rect x="3" y="3" width="250" height="250" rx="26" fill="none" stroke="url(#rim)" stroke-width="2.4"/>
+</svg>

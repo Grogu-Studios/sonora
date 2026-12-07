@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Keystone Oracle">
+
+  <defs>
+    <radialGradient id="bg" cx="93%" cy="108%" r="85%">
+      <stop offset="0%" stop-color="#3b2810"/>
+      <stop offset="100%" stop-color="#140e06"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#ffbe55" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#43c9e9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#140e06" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffbe55" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#43c9e9" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#ffbe55" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="visorG" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#43c9e9"/>
+      <stop offset="55%" stop-color="#ffbe55"/>
+      <stop offset="100%" stop-color="#140e06"/>
+    </linearGradient>
+    <linearGradient id="bodyG" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#2b2014"/>
+      <stop offset="100%" stop-color="#3b2810"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="28" fill="url(#bg)"/>
+  <circle cx="128" cy="122" r="106" fill="url(#halo)"/>
+  <circle cx="222.9" cy="198.2" r="1.70" fill="#ffbe55" opacity="0.67"/><circle cx="145.4" cy="162.8" r="1.05" fill="#e9f7ff" opacity="0.82"/><circle cx="32.6" cy="196.2" r="1.71" fill="#e9f7ff" opacity="0.66"/><circle cx="116.3" cy="98.2" r="0.67" fill="#e9f7ff" opacity="0.49"/><circle cx="34.6" cy="75.9" r="0.78" fill="#e9f7ff" opacity="0.86"/><circle cx="190.7" cy="170.6" r="0.70" fill="#ffbe55" opacity="0.37"/><circle cx="12.4" cy="34.6" r="0.71" fill="#e9f7ff" opacity="0.64"/><circle cx="105.7" cy="165.0" r="1.90" fill="#e9f7ff" opacity="0.32"/><circle cx="39.4" cy="49.9" r="1.44" fill="#e9f7ff" opacity="0.28"/><circle cx="31.8" cy="128.5" r="1.05" fill="#e9f7ff" opacity="0.84"/><circle cx="15.5" cy="75.0" r="1.56" fill="#ffbe55" opacity="0.52"/><circle cx="58.8" cy="25.0" r="1.25" fill="#e9f7ff" opacity="0.31"/><circle cx="145.9" cy="197.1" r="0.94" fill="#e9f7ff" opacity="0.37"/><circle cx="159.7" cy="114.2" r="0.68" fill="#e9f7ff" opacity="0.83"/><circle cx="42.9" cy="192.0" r="1.41" fill="#e9f7ff" opacity="0.27"/><circle cx="169.5" cy="154.8" r="1.59" fill="#ffbe55" opacity="0.63"/><circle cx="161.4" cy="181.1" r="1.11" fill="#e9f7ff" opacity="0.30"/><circle cx="242.6" cy="92.2" r="0.63" fill="#e9f7ff" opacity="0.35"/>
+  <circle cx="128" cy="128" r="112" fill="none" stroke="#ffbe55" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 7"/>
+  
+<polygon points="56,74 68,62 72,82" fill="#ffbe55" opacity="0.7"/><polygon points="200,74 188,62 184,82" fill="#43c9e9" opacity="0.7"/><polygon points="62,164 74,154 70,174" fill="#43c9e9" opacity="0.6"/><polygon points="194,164 182,154 186,174" fill="#ffbe55" opacity="0.6"/><path d="M68 256 L82 62 L128 42 L174 62 L188 256 Z" fill="#2b2014" stroke="#ffbe55" stroke-width="2.4"/><polygon points="128,74 162,108 148,162 128,174 108,162 94,108" fill="url(#bodyG)" stroke="#43c9e9" stroke-width="2"/><line x1="128" y1="74" x2="128" y2="174" stroke="#140e06" stroke-width="2"/><circle cx="114" cy="116" r="4" fill="#ffbe55"/><circle cx="142" cy="116" r="4" fill="#ffbe55"/>
+<rect x="3" y="3" width="250" height="250" rx="26" fill="none" stroke="url(#rim)" stroke-width="2.4"/>
+</svg>

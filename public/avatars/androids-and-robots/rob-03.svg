@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Volt-99">
+
+  <defs>
+    <radialGradient id="bg" cx="136%" cy="87%" r="85%">
+      <stop offset="0%" stop-color="#45360e"/>
+      <stop offset="100%" stop-color="#191406"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#43c9e9" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#20efad" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#191406" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#43c9e9" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#20efad" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#43c9e9" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="visorG" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#20efad"/>
+      <stop offset="55%" stop-color="#43c9e9"/>
+      <stop offset="100%" stop-color="#191406"/>
+    </linearGradient>
+    <linearGradient id="bodyG" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#e8b93c"/>
+      <stop offset="100%" stop-color="#45360e"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="28" fill="url(#bg)"/>
+  <circle cx="128" cy="122" r="106" fill="url(#halo)"/>
+  <circle cx="35.3" cy="47.6" r="1.94" fill="#43c9e9" opacity="0.64"/><circle cx="64.2" cy="46.5" r="0.63" fill="#e9f7ff" opacity="0.47"/><circle cx="157.6" cy="42.4" r="0.71" fill="#e9f7ff" opacity="0.32"/><circle cx="139.4" cy="14.2" r="0.97" fill="#e9f7ff" opacity="0.55"/><circle cx="43.5" cy="189.4" r="1.28" fill="#e9f7ff" opacity="0.27"/><circle cx="174.1" cy="83.1" r="1.20" fill="#43c9e9" opacity="0.27"/><circle cx="177.7" cy="39.1" r="0.82" fill="#e9f7ff" opacity="0.34"/><circle cx="89.4" cy="131.4" r="1.65" fill="#e9f7ff" opacity="0.59"/><circle cx="109.1" cy="76.9" r="1.28" fill="#e9f7ff" opacity="0.70"/><circle cx="96.4" cy="53.9" r="1.45" fill="#e9f7ff" opacity="0.55"/><circle cx="64.8" cy="91.3" r="1.59" fill="#43c9e9" opacity="0.81"/><circle cx="228.7" cy="108.3" r="0.84" fill="#e9f7ff" opacity="0.54"/><circle cx="141.9" cy="73.6" r="1.06" fill="#e9f7ff" opacity="0.73"/><circle cx="238.4" cy="181.1" r="0.82" fill="#e9f7ff" opacity="0.85"/><circle cx="94.3" cy="34.5" r="1.59" fill="#e9f7ff" opacity="0.45"/><circle cx="85.1" cy="62.2" r="1.53" fill="#43c9e9" opacity="0.73"/><circle cx="177.3" cy="71.9" r="1.48" fill="#e9f7ff" opacity="0.40"/><circle cx="92.7" cy="159.6" r="0.67" fill="#e9f7ff" opacity="0.61"/>
+  <circle cx="128" cy="128" r="112" fill="none" stroke="#43c9e9" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 7"/>
+  
+<path d="M48 256 L64 192 L102 178 L154 178 L192 192 L208 256 Z" fill="url(#bodyG)" stroke="#43c9e9" stroke-width="2"/><circle cx="128" cy="218" r="14" fill="#191406" stroke="#43c9e9" stroke-width="2.2"/><circle cx="128" cy="218" r="6" fill="#20efad"/><line x1="94" y1="64" x2="80" y2="28" stroke="#43c9e9" stroke-width="3.5" stroke-linecap="round"/><circle cx="80" cy="26" r="4.5" fill="#20efad"/><line x1="162" y1="64" x2="176" y2="28" stroke="#43c9e9" stroke-width="3.5" stroke-linecap="round"/><circle cx="176" cy="26" r="4.5" fill="#20efad"/><rect x="74" y="62" width="108" height="104" rx="24" fill="url(#bodyG)" stroke="#43c9e9" stroke-width="2.2"/><rect x="86" y="98" width="84" height="22" rx="10" fill="#191406" stroke="#43c9e9" stroke-width="2"/><rect x="94" y="105" width="68" height="8" rx="4" fill="#43c9e9"/><rect x="104" y="142" width="48" height="16" rx="4" fill="#191406" stroke="#43c9e9" stroke-width="1.5"/><line x1="114" y1="142" x2="114" y2="158" stroke="#43c9e9" stroke-width="1.5"/><line x1="128" y1="142" x2="128" y2="158" stroke="#43c9e9" stroke-width="1.5"/><line x1="142" y1="142" x2="142" y2="158" stroke="#43c9e9" stroke-width="1.5"/>
+<rect x="3" y="3" width="250" height="250" rx="26" fill="none" stroke="url(#rim)" stroke-width="2.4"/>
+</svg>

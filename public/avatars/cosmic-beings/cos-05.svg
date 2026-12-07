@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Pulsar-V">
+
+  <defs>
+    <radialGradient id="bg" cx="149%" cy="139%" r="85%">
+      <stop offset="0%" stop-color="#0b3859"/>
+      <stop offset="100%" stop-color="#041421"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#20efad" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#a8ffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#041421" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#20efad" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#a8ffff" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#20efad" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="visorG" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#a8ffff"/>
+      <stop offset="55%" stop-color="#20efad"/>
+      <stop offset="100%" stop-color="#041421"/>
+    </linearGradient>
+    <linearGradient id="bodyG" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#2095d6"/>
+      <stop offset="100%" stop-color="#0b3859"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="28" fill="url(#bg)"/>
+  <circle cx="128" cy="122" r="106" fill="url(#halo)"/>
+  <circle cx="186.7" cy="123.5" r="1.90" fill="#20efad" opacity="0.26"/><circle cx="168.3" cy="32.1" r="1.58" fill="#e9f7ff" opacity="0.80"/><circle cx="208.1" cy="124.8" r="1.62" fill="#e9f7ff" opacity="0.36"/><circle cx="158.7" cy="94.6" r="0.97" fill="#e9f7ff" opacity="0.44"/><circle cx="37.0" cy="81.3" r="0.92" fill="#e9f7ff" opacity="0.75"/><circle cx="36.0" cy="10.9" r="0.62" fill="#20efad" opacity="0.35"/><circle cx="18.8" cy="164.0" r="1.71" fill="#e9f7ff" opacity="0.49"/><circle cx="151.1" cy="89.4" r="0.87" fill="#e9f7ff" opacity="0.81"/><circle cx="210.6" cy="58.8" r="0.99" fill="#e9f7ff" opacity="0.62"/><circle cx="42.8" cy="184.3" r="0.82" fill="#e9f7ff" opacity="0.39"/><circle cx="208.0" cy="158.7" r="1.54" fill="#20efad" opacity="0.67"/><circle cx="70.2" cy="156.9" r="0.61" fill="#e9f7ff" opacity="0.39"/><circle cx="145.5" cy="60.6" r="0.86" fill="#e9f7ff" opacity="0.45"/><circle cx="42.2" cy="112.4" r="1.60" fill="#e9f7ff" opacity="0.53"/><circle cx="88.5" cy="65.9" r="1.95" fill="#e9f7ff" opacity="0.83"/><circle cx="182.8" cy="30.6" r="1.87" fill="#20efad" opacity="0.57"/><circle cx="135.0" cy="176.6" r="1.16" fill="#e9f7ff" opacity="0.84"/><circle cx="21.9" cy="120.7" r="0.79" fill="#e9f7ff" opacity="0.25"/>
+  <circle cx="128" cy="128" r="112" fill="none" stroke="#20efad" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 7"/>
+  
+<line x1="128" y1="16" x2="128" y2="236" stroke="#a8ffff" stroke-width="5" opacity="0.55"/><circle cx="128" cy="116" r="72" fill="none" stroke="#20efad" stroke-width="2" stroke-dasharray="10 6"/><path d="M56 256 C68 194 94 174 128 174 C162 174 188 194 200 256 Z" fill="#2095d6" fill-opacity="0.48" stroke="#20efad" stroke-width="1.8"/><circle cx="128" cy="114" r="52" fill="url(#bodyG)" stroke="#a8ffff" stroke-width="2.2"/><circle cx="110" cy="112" r="6" fill="#ffffff"/><circle cx="146" cy="112" r="6" fill="#ffffff"/><circle cx="110" cy="112" r="12" fill="#20efad" opacity="0.35"/><circle cx="146" cy="112" r="12" fill="#20efad" opacity="0.35"/>
+<rect x="3" y="3" width="250" height="250" rx="26" fill="none" stroke="url(#rim)" stroke-width="2.4"/>
+</svg>

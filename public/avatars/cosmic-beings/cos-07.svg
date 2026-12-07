@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Umbra Eclipse">
+
+  <defs>
+    <radialGradient id="bg" cx="132%" cy="121%" r="85%">
+      <stop offset="0%" stop-color="#1b1d33"/>
+      <stop offset="100%" stop-color="#080912"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#ffd166" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#ff8c42" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#080912" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd166" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#ff8c42" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#ffd166" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="visorG" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#ff8c42"/>
+      <stop offset="55%" stop-color="#ffd166"/>
+      <stop offset="100%" stop-color="#080912"/>
+    </linearGradient>
+    <linearGradient id="bodyG" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#10121f"/>
+      <stop offset="100%" stop-color="#1b1d33"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="28" fill="url(#bg)"/>
+  <circle cx="128" cy="122" r="106" fill="url(#halo)"/>
+  <circle cx="50.7" cy="14.8" r="1.95" fill="#ffd166" opacity="0.89"/><circle cx="144.8" cy="51.2" r="1.86" fill="#e9f7ff" opacity="0.59"/><circle cx="63.3" cy="100.9" r="1.78" fill="#e9f7ff" opacity="0.59"/><circle cx="234.5" cy="68.1" r="1.07" fill="#e9f7ff" opacity="0.56"/><circle cx="47.2" cy="94.9" r="1.38" fill="#e9f7ff" opacity="0.35"/><circle cx="92.3" cy="122.1" r="1.31" fill="#ffd166" opacity="0.71"/><circle cx="128.8" cy="196.3" r="1.67" fill="#e9f7ff" opacity="0.58"/><circle cx="201.7" cy="41.7" r="1.07" fill="#e9f7ff" opacity="0.84"/><circle cx="101.9" cy="72.6" r="1.62" fill="#e9f7ff" opacity="0.54"/><circle cx="71.9" cy="180.2" r="0.74" fill="#e9f7ff" opacity="0.62"/><circle cx="149.4" cy="84.8" r="0.76" fill="#ffd166" opacity="0.66"/><circle cx="243.2" cy="152.5" r="0.63" fill="#e9f7ff" opacity="0.73"/><circle cx="71.7" cy="101.4" r="1.80" fill="#e9f7ff" opacity="0.87"/><circle cx="14.6" cy="101.9" r="1.94" fill="#e9f7ff" opacity="0.63"/><circle cx="37.3" cy="82.2" r="0.77" fill="#e9f7ff" opacity="0.75"/><circle cx="173.4" cy="126.0" r="0.73" fill="#ffd166" opacity="0.71"/><circle cx="72.6" cy="151.6" r="0.99" fill="#e9f7ff" opacity="0.82"/><circle cx="56.5" cy="141.9" r="1.64" fill="#e9f7ff" opacity="0.51"/>
+  <circle cx="128" cy="128" r="112" fill="none" stroke="#ffd166" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 7"/>
+  
+<circle cx="128" cy="114" r="60" fill="none" stroke="#ffd166" stroke-width="4"/><circle cx="172" cy="74" r="10" fill="#ffffff"/><circle cx="172" cy="74" r="20" fill="#ffd166" opacity="0.4"/><path d="M56 256 C68 194 94 174 128 174 C162 174 188 194 200 256 Z" fill="#10121f" fill-opacity="0.48" stroke="#ffd166" stroke-width="1.8"/><circle cx="128" cy="114" r="54" fill="#080912" stroke="#ffd166" stroke-width="3"/><path d="M104 114 Q128 134 152 114 Q128 122 104 114 Z" fill="#ffd166"/>
+<rect x="3" y="3" width="250" height="250" rx="26" fill="none" stroke="url(#rim)" stroke-width="2.4"/>
+</svg>

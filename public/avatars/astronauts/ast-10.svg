@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Mateo Silva">
+
+  <defs>
+    <radialGradient id="bg" cx="123%" cy="112%" r="85%">
+      <stop offset="0%" stop-color="#203245"/>
+      <stop offset="100%" stop-color="#0b131c"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#ffd166" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#ff8c42" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0b131c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd166" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#ff8c42" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#ffd166" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="visorG" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#ff8c42"/>
+      <stop offset="55%" stop-color="#ffd166"/>
+      <stop offset="100%" stop-color="#0b131c"/>
+    </linearGradient>
+    <linearGradient id="bodyG" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#b5c2cc"/>
+      <stop offset="100%" stop-color="#203245"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="28" fill="url(#bg)"/>
+  <circle cx="128" cy="122" r="106" fill="url(#halo)"/>
+  <circle cx="58.8" cy="87.4" r="0.92" fill="#ffd166" opacity="0.83"/><circle cx="81.9" cy="86.0" r="1.88" fill="#e9f7ff" opacity="0.67"/><circle cx="108.6" cy="96.5" r="1.27" fill="#e9f7ff" opacity="0.43"/><circle cx="194.2" cy="26.8" r="1.78" fill="#e9f7ff" opacity="0.41"/><circle cx="211.9" cy="157.4" r="1.48" fill="#e9f7ff" opacity="0.73"/><circle cx="236.4" cy="92.2" r="1.95" fill="#ffd166" opacity="0.89"/><circle cx="188.0" cy="184.1" r="0.77" fill="#e9f7ff" opacity="0.70"/><circle cx="203.6" cy="165.6" r="1.18" fill="#e9f7ff" opacity="0.62"/><circle cx="15.2" cy="22.6" r="0.70" fill="#e9f7ff" opacity="0.80"/><circle cx="77.2" cy="26.5" r="0.69" fill="#e9f7ff" opacity="0.59"/><circle cx="54.7" cy="118.6" r="0.61" fill="#ffd166" opacity="0.68"/><circle cx="84.5" cy="25.2" r="1.57" fill="#e9f7ff" opacity="0.82"/><circle cx="70.0" cy="13.7" r="1.86" fill="#e9f7ff" opacity="0.85"/><circle cx="219.2" cy="153.8" r="1.17" fill="#e9f7ff" opacity="0.26"/><circle cx="59.6" cy="176.7" r="1.33" fill="#e9f7ff" opacity="0.44"/><circle cx="181.6" cy="174.1" r="1.19" fill="#ffd166" opacity="0.59"/><circle cx="117.6" cy="142.8" r="0.78" fill="#e9f7ff" opacity="0.25"/><circle cx="203.9" cy="42.8" r="0.73" fill="#e9f7ff" opacity="0.36"/>
+  <circle cx="128" cy="128" r="112" fill="none" stroke="#ffd166" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 7"/>
+  
+<path d="M32 256 L48 192 L88 176 L168 176 L208 192 L224 256 Z" fill="url(#bodyG)" stroke="#ffd166" stroke-width="2.2"/><path d="M74 186 L92 256 M182 186 L164 256" stroke="#0b131c" stroke-width="4" opacity="0.5"/><ellipse cx="128" cy="180" rx="50" ry="13" fill="#203245" stroke="#ffd166" stroke-width="2.5"/><ellipse cx="128" cy="179" rx="41" ry="8" fill="#0b131c"/><path d="M66 102 C66 64 94 50 128 50 C162 50 190 64 190 102 L182 164 L128 180 L74 164 Z" fill="url(#bodyG)" stroke="#ffd166" stroke-width="2.4"/><rect x="78" y="98" width="100" height="32" rx="12" fill="url(#visorG)" stroke="#ff8c42" stroke-width="2.2"/><path d="M94 92 Q114 80 144 86" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.45"/><circle cx="152" cy="96" r="3" fill="#ffffff" opacity="0.5"/><rect x="108" y="212" width="40" height="22" rx="6" fill="#0b131c" stroke="#ffd166" stroke-width="1.6"/><circle cx="118" cy="223" r="3" fill="#ff8c42"/><line x1="126" y1="220" x2="142" y2="220" stroke="#ffd166" stroke-width="2"/><line x1="126" y1="226" x2="138" y2="226" stroke="#b5c2cc" stroke-width="2" opacity="0.7"/>
+<rect x="3" y="3" width="250" height="250" rx="26" fill="none" stroke="url(#rim)" stroke-width="2.4"/>
+</svg>

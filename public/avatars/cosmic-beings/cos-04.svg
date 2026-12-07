@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Astraea Lines">
+
+  <defs>
+    <radialGradient id="bg" cx="136%" cy="88%" r="85%">
+      <stop offset="0%" stop-color="#122659"/>
+      <stop offset="100%" stop-color="#050b1f"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#73f7ff" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#050b1f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#73f7ff" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#73f7ff" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="visorG" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#73f7ff"/>
+      <stop offset="100%" stop-color="#050b1f"/>
+    </linearGradient>
+    <linearGradient id="bodyG" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#3b64b8"/>
+      <stop offset="100%" stop-color="#122659"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="28" fill="url(#bg)"/>
+  <circle cx="128" cy="122" r="106" fill="url(#halo)"/>
+  <circle cx="234.7" cy="164.2" r="1.22" fill="#73f7ff" opacity="0.58"/><circle cx="156.6" cy="41.6" r="1.72" fill="#e9f7ff" opacity="0.37"/><circle cx="135.7" cy="112.9" r="1.70" fill="#e9f7ff" opacity="0.80"/><circle cx="80.6" cy="176.4" r="1.02" fill="#e9f7ff" opacity="0.50"/><circle cx="42.1" cy="88.1" r="1.15" fill="#e9f7ff" opacity="0.88"/><circle cx="64.2" cy="161.5" r="1.67" fill="#73f7ff" opacity="0.53"/><circle cx="73.8" cy="180.1" r="1.69" fill="#e9f7ff" opacity="0.54"/><circle cx="60.4" cy="65.5" r="0.97" fill="#e9f7ff" opacity="0.82"/><circle cx="156.3" cy="160.7" r="1.31" fill="#e9f7ff" opacity="0.58"/><circle cx="57.3" cy="87.2" r="0.78" fill="#e9f7ff" opacity="0.83"/><circle cx="62.7" cy="121.8" r="1.85" fill="#73f7ff" opacity="0.34"/><circle cx="40.7" cy="154.7" r="1.32" fill="#e9f7ff" opacity="0.89"/><circle cx="108.6" cy="81.0" r="0.63" fill="#e9f7ff" opacity="0.33"/><circle cx="144.4" cy="12.2" r="1.07" fill="#e9f7ff" opacity="0.25"/><circle cx="178.9" cy="74.0" r="0.66" fill="#e9f7ff" opacity="0.47"/><circle cx="62.1" cy="173.3" r="1.30" fill="#73f7ff" opacity="0.31"/><circle cx="103.8" cy="164.1" r="1.78" fill="#e9f7ff" opacity="0.83"/><circle cx="39.2" cy="131.3" r="1.22" fill="#e9f7ff" opacity="0.71"/>
+  <circle cx="128" cy="128" r="112" fill="none" stroke="#73f7ff" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 7"/>
+  
+<circle cx="128" cy="114" r="74" fill="none" stroke="#73f7ff" stroke-width="2" opacity="0.6"/><circle cx="128" cy="114" r="88" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-dasharray="3 8" opacity="0.55"/><path d="M56 256 C68 194 94 174 128 174 C162 174 188 194 200 256 Z" fill="#3b64b8" fill-opacity="0.48" stroke="#73f7ff" stroke-width="1.8"/><circle cx="128" cy="114" r="52" fill="#122659" fill-opacity="0.7" stroke="#73f7ff" stroke-width="2"/><path d="M98 98 L128 84 L158 102 L144 138 L110 134 Z" fill="none" stroke="#ffffff" stroke-width="1.8"/><circle cx="98" cy="98" r="4.5" fill="#fff"/><circle cx="128" cy="84" r="5.5" fill="#73f7ff"/><circle cx="158" cy="102" r="4.5" fill="#fff"/><circle cx="144" cy="138" r="4" fill="#ffffff"/><circle cx="110" cy="134" r="4" fill="#ffffff"/>
+<rect x="3" y="3" width="250" height="250" rx="26" fill="none" stroke="url(#rim)" stroke-width="2.4"/>
+</svg>

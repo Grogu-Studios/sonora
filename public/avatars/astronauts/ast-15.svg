@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Lukas Weber">
+
+  <defs>
+    <radialGradient id="bg" cx="130%" cy="79%" r="85%">
+      <stop offset="0%" stop-color="#144424"/>
+      <stop offset="100%" stop-color="#07190e"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#7cf542" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#20efad" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#07190e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7cf542" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#20efad" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#7cf542" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="visorG" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#20efad"/>
+      <stop offset="55%" stop-color="#7cf542"/>
+      <stop offset="100%" stop-color="#07190e"/>
+    </linearGradient>
+    <linearGradient id="bodyG" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#c2d4c8"/>
+      <stop offset="100%" stop-color="#144424"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="28" fill="url(#bg)"/>
+  <circle cx="128" cy="122" r="106" fill="url(#halo)"/>
+  <circle cx="202.9" cy="19.2" r="1.70" fill="#7cf542" opacity="0.47"/><circle cx="46.5" cy="114.6" r="0.91" fill="#e9f7ff" opacity="0.68"/><circle cx="123.4" cy="60.5" r="1.51" fill="#e9f7ff" opacity="0.44"/><circle cx="191.9" cy="81.9" r="1.93" fill="#e9f7ff" opacity="0.59"/><circle cx="227.2" cy="177.8" r="0.76" fill="#e9f7ff" opacity="0.45"/><circle cx="88.9" cy="164.0" r="0.89" fill="#7cf542" opacity="0.78"/><circle cx="121.0" cy="42.6" r="0.71" fill="#e9f7ff" opacity="0.84"/><circle cx="163.5" cy="94.1" r="1.49" fill="#e9f7ff" opacity="0.65"/><circle cx="84.2" cy="138.3" r="1.64" fill="#e9f7ff" opacity="0.67"/><circle cx="120.8" cy="115.4" r="1.96" fill="#e9f7ff" opacity="0.60"/><circle cx="82.9" cy="197.7" r="1.53" fill="#7cf542" opacity="0.33"/><circle cx="228.1" cy="18.7" r="0.90" fill="#e9f7ff" opacity="0.35"/><circle cx="191.4" cy="74.9" r="1.17" fill="#e9f7ff" opacity="0.51"/><circle cx="61.7" cy="43.1" r="0.98" fill="#e9f7ff" opacity="0.72"/><circle cx="98.8" cy="11.2" r="1.65" fill="#e9f7ff" opacity="0.64"/><circle cx="51.5" cy="32.3" r="0.88" fill="#7cf542" opacity="0.48"/><circle cx="24.0" cy="105.3" r="1.23" fill="#e9f7ff" opacity="0.87"/><circle cx="23.7" cy="74.5" r="0.60" fill="#e9f7ff" opacity="0.43"/>
+  <circle cx="128" cy="128" r="112" fill="none" stroke="#7cf542" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 7"/>
+  
+<path d="M40 256 C46 196 80 176 128 176 C176 176 210 196 216 256 Z" fill="url(#bodyG)" stroke="#7cf542" stroke-opacity="0.45" stroke-width="2"/><ellipse cx="128" cy="180" rx="50" ry="13" fill="#144424" stroke="#7cf542" stroke-width="2.5"/><ellipse cx="128" cy="179" rx="41" ry="8" fill="#07190e"/><rect x="54" y="96" width="14" height="24" rx="4" fill="#144424" stroke="#7cf542" stroke-width="2"/><circle cx="61" cy="108" r="4" fill="#20efad"/><rect x="188" y="96" width="14" height="24" rx="4" fill="#144424" stroke="#7cf542" stroke-width="2"/><circle cx="195" cy="108" r="4" fill="#20efad"/><rect x="64" y="54" width="128" height="122" rx="40" fill="url(#bodyG)" stroke="#7cf542" stroke-width="2.6"/><path d="M64 114 H192" stroke="#07190e" stroke-width="3" opacity="0.45"/><path d="M78 112 C78 82 100 72 128 72 C156 72 178 82 178 112 C178 144 156 156 128 156 C100 156 78 144 78 112 Z" fill="url(#visorG)" stroke="#20efad" stroke-width="2"/><path d="M94 92 Q114 80 144 86" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.45"/><circle cx="152" cy="96" r="3" fill="#ffffff" opacity="0.5"/><rect x="108" y="212" width="40" height="22" rx="6" fill="#07190e" stroke="#7cf542" stroke-width="1.6"/><circle cx="118" cy="223" r="3" fill="#20efad"/><line x1="126" y1="220" x2="142" y2="220" stroke="#7cf542" stroke-width="2"/><line x1="126" y1="226" x2="138" y2="226" stroke="#c2d4c8" stroke-width="2" opacity="0.7"/>
+<rect x="3" y="3" width="250" height="250" rx="26" fill="none" stroke="url(#rim)" stroke-width="2.4"/>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Xylar of Vell">
+
+  <defs>
+    <radialGradient id="bg" cx="100%" cy="105%" r="85%">
+      <stop offset="0%" stop-color="#0c445c"/>
+      <stop offset="100%" stop-color="#041a24"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#20efad" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#8cf7ff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#041a24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#20efad" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#8cf7ff" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#20efad" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="visorG" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#8cf7ff"/>
+      <stop offset="55%" stop-color="#20efad"/>
+      <stop offset="100%" stop-color="#041a24"/>
+    </linearGradient>
+    <linearGradient id="bodyG" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#20b5c9"/>
+      <stop offset="100%" stop-color="#0c445c"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="28" fill="url(#bg)"/>
+  <circle cx="128" cy="122" r="106" fill="url(#halo)"/>
+  <circle cx="61.7" cy="186.3" r="0.66" fill="#20efad" opacity="0.39"/><circle cx="104.7" cy="171.8" r="0.94" fill="#e9f7ff" opacity="0.74"/><circle cx="191.6" cy="137.9" r="0.88" fill="#e9f7ff" opacity="0.39"/><circle cx="16.7" cy="127.7" r="1.88" fill="#e9f7ff" opacity="0.74"/><circle cx="51.6" cy="94.9" r="0.82" fill="#e9f7ff" opacity="0.82"/><circle cx="106.9" cy="192.3" r="1.17" fill="#20efad" opacity="0.54"/><circle cx="172.6" cy="143.5" r="1.43" fill="#e9f7ff" opacity="0.73"/><circle cx="61.3" cy="17.3" r="1.00" fill="#e9f7ff" opacity="0.67"/><circle cx="234.2" cy="19.4" r="0.85" fill="#e9f7ff" opacity="0.66"/><circle cx="219.5" cy="197.5" r="0.74" fill="#e9f7ff" opacity="0.46"/><circle cx="134.9" cy="47.6" r="1.79" fill="#20efad" opacity="0.76"/><circle cx="215.6" cy="153.3" r="1.33" fill="#e9f7ff" opacity="0.77"/><circle cx="32.1" cy="51.8" r="0.95" fill="#e9f7ff" opacity="0.74"/><circle cx="70.0" cy="61.8" r="1.25" fill="#e9f7ff" opacity="0.82"/><circle cx="49.4" cy="33.1" r="0.74" fill="#e9f7ff" opacity="0.31"/><circle cx="19.3" cy="187.9" r="1.05" fill="#20efad" opacity="0.64"/><circle cx="113.4" cy="148.2" r="1.66" fill="#e9f7ff" opacity="0.84"/><circle cx="13.0" cy="84.8" r="0.96" fill="#e9f7ff" opacity="0.28"/>
+  <circle cx="128" cy="128" r="112" fill="none" stroke="#20efad" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 7"/>
+  
+<path d="M54 256 C62 204 88 186 128 186 C168 186 194 204 202 256 Z" fill="#0c445c" stroke="#20efad" stroke-width="2"/><path d="M106 164 L106 196 L150 196 L150 164 Z" fill="#20b5c9" opacity="0.85"/><path d="M74 96 C40 78 36 124 68 142 Z" fill="#20efad" opacity="0.82"/><path d="M182 96 C216 78 220 124 188 142 Z" fill="#20efad" opacity="0.82"/><path d="M86 68 C94 38 162 38 170 68 Z" fill="#8cf7ff" opacity="0.5"/><ellipse cx="128" cy="102" rx="58" ry="52" fill="url(#bodyG)" stroke="#20efad" stroke-width="2"/><path d="M96 144 Q88 182 76 196 M114 148 Q112 186 106 202 M142 148 Q144 186 150 202 M160 144 Q168 182 180 196" fill="none" stroke="#20b5c9" stroke-width="9" stroke-linecap="round"/><ellipse cx="106" cy="112" rx="12" ry="8" transform="rotate(14 106 112)" fill="#20efad"/><ellipse cx="150" cy="112" rx="12" ry="8" transform="rotate(-14 150 112)" fill="#20efad"/><circle cx="106" cy="112" r="3.5" fill="#041a24"/><circle cx="150" cy="112" r="3.5" fill="#041a24"/><circle cx="96" cy="136" r="2.5" fill="#8cf7ff"/><circle cx="104" cy="144" r="2" fill="#20efad"/><circle cx="160" cy="136" r="2.5" fill="#8cf7ff"/><circle cx="152" cy="144" r="2" fill="#20efad"/>
+<rect x="3" y="3" width="250" height="250" rx="26" fill="none" stroke="url(#rim)" stroke-width="2.4"/>
+</svg>

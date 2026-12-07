@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Mina Alverez">
+
+  <defs>
+    <radialGradient id="bg" cx="126%" cy="75%" r="85%">
+      <stop offset="0%" stop-color="#1a314c"/>
+      <stop offset="100%" stop-color="#09121e"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#20efad" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#8fffe0" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#09121e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#20efad" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#8fffe0" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#20efad" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="visorG" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#8fffe0"/>
+      <stop offset="55%" stop-color="#20efad"/>
+      <stop offset="100%" stop-color="#09121e"/>
+    </linearGradient>
+    <linearGradient id="bodyG" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#58728a"/>
+      <stop offset="100%" stop-color="#1a314c"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="28" fill="url(#bg)"/>
+  <circle cx="128" cy="122" r="106" fill="url(#halo)"/>
+  <circle cx="190.3" cy="42.3" r="0.74" fill="#20efad" opacity="0.62"/><circle cx="105.4" cy="30.4" r="0.69" fill="#e9f7ff" opacity="0.80"/><circle cx="88.4" cy="34.4" r="1.28" fill="#e9f7ff" opacity="0.53"/><circle cx="149.5" cy="94.4" r="1.07" fill="#e9f7ff" opacity="0.84"/><circle cx="71.2" cy="175.5" r="1.19" fill="#e9f7ff" opacity="0.79"/><circle cx="200.6" cy="122.4" r="1.59" fill="#20efad" opacity="0.47"/><circle cx="147.0" cy="13.2" r="1.34" fill="#e9f7ff" opacity="0.60"/><circle cx="115.3" cy="169.3" r="1.61" fill="#e9f7ff" opacity="0.37"/><circle cx="151.1" cy="122.3" r="1.89" fill="#e9f7ff" opacity="0.88"/><circle cx="57.5" cy="68.2" r="1.30" fill="#e9f7ff" opacity="0.40"/><circle cx="14.6" cy="26.1" r="2.00" fill="#20efad" opacity="0.77"/><circle cx="137.2" cy="136.6" r="1.99" fill="#e9f7ff" opacity="0.60"/><circle cx="47.8" cy="71.4" r="1.59" fill="#e9f7ff" opacity="0.72"/><circle cx="62.2" cy="135.6" r="1.76" fill="#e9f7ff" opacity="0.36"/><circle cx="77.7" cy="37.8" r="1.17" fill="#e9f7ff" opacity="0.78"/><circle cx="197.4" cy="94.6" r="1.56" fill="#20efad" opacity="0.48"/><circle cx="224.3" cy="181.6" r="1.04" fill="#e9f7ff" opacity="0.84"/><circle cx="86.3" cy="149.6" r="0.98" fill="#e9f7ff" opacity="0.80"/>
+  <circle cx="128" cy="128" r="112" fill="none" stroke="#20efad" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 7"/>
+  
+<path d="M34 256 C44 190 76 174 128 174 C180 174 212 190 222 256 Z" fill="url(#bodyG)" stroke="#20efad" stroke-opacity="0.45" stroke-width="2"/><path d="M62 152 C58 84 82 48 128 48 C174 48 198 84 194 152 L176 184 L80 184 Z" fill="#58728a" stroke="#20efad" stroke-width="2"/><ellipse cx="128" cy="122" rx="44" ry="50" fill="#09121e" stroke="#1a314c" stroke-width="2"/><rect x="92" y="78" width="72" height="16" rx="8" fill="#1a314c" stroke="#20efad" stroke-width="2"/><circle cx="106" cy="86" r="4" fill="#8fffe0"/><circle cx="128" cy="86" r="5.5" fill="#fff"/><circle cx="150" cy="86" r="4" fill="#8fffe0"/><rect x="92" y="102" width="72" height="22" rx="9" fill="url(#visorG)" stroke="#20efad" stroke-width="2"/><path d="M96 138 L128 132 L160 138 L154 166 L128 176 L102 166 Z" fill="#1a314c" stroke="#20efad" stroke-width="2"/><line x1="112" y1="150" x2="144" y2="150" stroke="#8fffe0" stroke-width="2"/><line x1="116" y1="158" x2="140" y2="158" stroke="#20efad" stroke-width="2"/>
+<rect x="3" y="3" width="250" height="250" rx="26" fill="none" stroke="url(#rim)" stroke-width="2.4"/>
+</svg>

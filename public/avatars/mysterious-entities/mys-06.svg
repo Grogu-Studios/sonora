@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Eclipse Watcher">
+
+  <defs>
+    <radialGradient id="bg" cx="120%" cy="86%" r="85%">
+      <stop offset="0%" stop-color="#3b1222"/>
+      <stop offset="100%" stop-color="#14070c"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#ff5d7d" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#ffd166" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#14070c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff5d7d" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#ffd166" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#ff5d7d" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="visorG" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#ffd166"/>
+      <stop offset="55%" stop-color="#ff5d7d"/>
+      <stop offset="100%" stop-color="#14070c"/>
+    </linearGradient>
+    <linearGradient id="bodyG" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#211018"/>
+      <stop offset="100%" stop-color="#3b1222"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="28" fill="url(#bg)"/>
+  <circle cx="128" cy="122" r="106" fill="url(#halo)"/>
+  <circle cx="22.8" cy="22.6" r="0.76" fill="#ff5d7d" opacity="0.43"/><circle cx="19.5" cy="77.1" r="1.15" fill="#e9f7ff" opacity="0.79"/><circle cx="220.1" cy="114.1" r="0.97" fill="#e9f7ff" opacity="0.64"/><circle cx="123.2" cy="122.6" r="1.62" fill="#e9f7ff" opacity="0.61"/><circle cx="220.9" cy="14.5" r="1.55" fill="#e9f7ff" opacity="0.41"/><circle cx="169.4" cy="145.1" r="1.07" fill="#ff5d7d" opacity="0.70"/><circle cx="213.5" cy="79.2" r="0.89" fill="#e9f7ff" opacity="0.87"/><circle cx="226.0" cy="189.6" r="0.97" fill="#e9f7ff" opacity="0.86"/><circle cx="64.7" cy="82.8" r="1.42" fill="#e9f7ff" opacity="0.66"/><circle cx="133.1" cy="51.9" r="1.44" fill="#e9f7ff" opacity="0.79"/><circle cx="162.9" cy="27.8" r="1.59" fill="#ff5d7d" opacity="0.27"/><circle cx="92.2" cy="44.7" r="1.87" fill="#e9f7ff" opacity="0.42"/><circle cx="13.8" cy="13.6" r="1.60" fill="#e9f7ff" opacity="0.74"/><circle cx="168.1" cy="66.2" r="1.27" fill="#e9f7ff" opacity="0.74"/><circle cx="157.0" cy="118.6" r="1.85" fill="#e9f7ff" opacity="0.31"/><circle cx="95.8" cy="10.1" r="1.11" fill="#ff5d7d" opacity="0.34"/><circle cx="210.2" cy="103.6" r="1.16" fill="#e9f7ff" opacity="0.39"/><circle cx="87.1" cy="187.1" r="1.00" fill="#e9f7ff" opacity="0.80"/>
+  <circle cx="128" cy="128" r="112" fill="none" stroke="#ff5d7d" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 7"/>
+  
+<ellipse cx="128" cy="116" rx="92" ry="28" fill="none" stroke="#ff5d7d" stroke-width="2.2" transform="rotate(18 128 116)"/><ellipse cx="128" cy="116" rx="92" ry="28" fill="none" stroke="#ffd166" stroke-width="1.4" transform="rotate(-18 128 116)"/><path d="M40 256 L66 132 C72 64 96 42 128 42 C160 42 184 64 190 132 L216 256 Z" fill="#211018" stroke="#ff5d7d" stroke-width="2.2"/><path d="M84 134 C86 80 104 64 128 64 C152 64 170 80 172 134 L152 178 L104 178 Z" fill="#14070c"/><circle cx="128" cy="116" r="32" fill="#14070c" stroke="#ff5d7d" stroke-width="3"/><circle cx="136" cy="116" r="24" fill="#211018"/><circle cx="110" cy="116" r="4" fill="#ffd166"/>
+<rect x="3" y="3" width="250" height="250" rx="26" fill="none" stroke="url(#rim)" stroke-width="2.4"/>
+</svg>

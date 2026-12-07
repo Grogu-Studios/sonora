@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Nyx-Cyber">
+
+  <defs>
+    <radialGradient id="bg" cx="112%" cy="114%" r="85%">
+      <stop offset="0%" stop-color="#12222e"/>
+      <stop offset="100%" stop-color="#070c12"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#20efad" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#43c9e9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#070c12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#20efad" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#43c9e9" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#20efad" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="visorG" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#43c9e9"/>
+      <stop offset="55%" stop-color="#20efad"/>
+      <stop offset="100%" stop-color="#070c12"/>
+    </linearGradient>
+    <linearGradient id="bodyG" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#263642"/>
+      <stop offset="100%" stop-color="#12222e"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="28" fill="url(#bg)"/>
+  <circle cx="128" cy="122" r="106" fill="url(#halo)"/>
+  <circle cx="227.4" cy="20.1" r="0.65" fill="#20efad" opacity="0.60"/><circle cx="17.0" cy="84.6" r="1.21" fill="#e9f7ff" opacity="0.70"/><circle cx="100.1" cy="184.4" r="1.04" fill="#e9f7ff" opacity="0.76"/><circle cx="59.0" cy="151.1" r="1.17" fill="#e9f7ff" opacity="0.78"/><circle cx="63.9" cy="26.6" r="0.79" fill="#e9f7ff" opacity="0.76"/><circle cx="54.7" cy="115.6" r="1.19" fill="#20efad" opacity="0.34"/><circle cx="165.7" cy="103.8" r="0.74" fill="#e9f7ff" opacity="0.52"/><circle cx="190.6" cy="36.0" r="0.67" fill="#e9f7ff" opacity="0.63"/><circle cx="123.6" cy="104.5" r="1.14" fill="#e9f7ff" opacity="0.53"/><circle cx="154.4" cy="45.7" r="1.28" fill="#e9f7ff" opacity="0.35"/><circle cx="179.7" cy="133.4" r="1.42" fill="#20efad" opacity="0.78"/><circle cx="110.8" cy="99.5" r="0.87" fill="#e9f7ff" opacity="0.56"/><circle cx="226.4" cy="155.2" r="1.54" fill="#e9f7ff" opacity="0.28"/><circle cx="183.1" cy="160.2" r="1.49" fill="#e9f7ff" opacity="0.38"/><circle cx="224.0" cy="67.1" r="0.62" fill="#e9f7ff" opacity="0.29"/><circle cx="66.3" cy="63.2" r="0.65" fill="#20efad" opacity="0.35"/><circle cx="52.5" cy="22.0" r="1.15" fill="#e9f7ff" opacity="0.36"/><circle cx="161.8" cy="11.9" r="0.97" fill="#e9f7ff" opacity="0.48"/>
+  <circle cx="128" cy="128" r="112" fill="none" stroke="#20efad" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 7"/>
+  
+<path d="M48 256 L64 192 L102 178 L154 178 L192 192 L208 256 Z" fill="url(#bodyG)" stroke="#20efad" stroke-width="2"/><circle cx="128" cy="218" r="14" fill="#070c12" stroke="#20efad" stroke-width="2.2"/><circle cx="128" cy="218" r="6" fill="#43c9e9"/><path d="M82 104 C82 62 104 52 128 52 C152 52 174 62 174 104 L164 156 L128 176 L92 156 Z" fill="url(#bodyG)" stroke="#20efad" stroke-width="2.2"/><rect x="86" y="98" width="84" height="22" rx="10" fill="#070c12" stroke="#20efad" stroke-width="2"/><rect x="94" y="105" width="68" height="8" rx="4" fill="#20efad"/>
+<rect x="3" y="3" width="250" height="250" rx="26" fill="none" stroke="url(#rim)" stroke-width="2.4"/>
+</svg>

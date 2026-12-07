@@ -1,0 +1,197 @@
+import type { CelestialBodyId, CelestialFacts } from './types'
+
+/**
+ * Verified NASA Planetary Fact Sheet physical parameters paired with clearly documented
+ * compressed visualization radii (`displayOrbitRadius` and `displayRadius` in Earth radii = 1.0).
+ *
+ * VISUAL SCALE DISCLOSURE:
+ * True interplanetary distances span ~30 AU (~4.5 billion km, or ~700,000 Earth radii).
+ * Rendering true 1:1 scale would make planets sub-pixel invisible.
+ * SONORA preserves true orbital ordering, real J2000 Keplerian directions, orbital inclinations,
+ * and retrograde/prograde directions while applying a smooth compressed radial mapping.
+ */
+export const CELESTIAL_FACTS: Record<CelestialBodyId, CelestialFacts> = {
+  sun: {
+    id: 'sun',
+    name: 'The Sun',
+    category: 'Star',
+    meanDistanceAu: 0,
+    orbitalPeriodDays: 0,
+    orbitalPeriodLabel: 'Galactic ~230 Myr',
+    diameterKm: 1_392_700,
+    rotationPeriodLabel: '25.4 d (equator)',
+    axialTiltDeg: 7.25,
+    moonsCount: 0,
+    description:
+      'G-type main-sequence star containing 99.86% of the Solar System’s mass and serving as the authoritative light source for every planet and moon.',
+    displayOrbitRadius: 0,
+    displayRadius: 3.1,
+    accentColor: '#ffbe5c',
+  },
+  mercury: {
+    id: 'mercury',
+    name: 'Mercury',
+    category: 'Terrestrial Planet',
+    meanDistanceAu: 0.387,
+    orbitalPeriodDays: 87.97,
+    orbitalPeriodLabel: '88.0 days',
+    diameterKm: 4879,
+    rotationPeriodLabel: '58.6 Earth days',
+    axialTiltDeg: 0.03,
+    moonsCount: 0,
+    description:
+      'Innermost rocky planet with an ancient heavily cratered silicate crust and the highest orbital eccentricity among the eight major planets.',
+    displayOrbitRadius: 11.5,
+    displayRadius: 0.42,
+    accentColor: '#b7b3ac',
+  },
+  venus: {
+    id: 'venus',
+    name: 'Venus',
+    category: 'Terrestrial Planet',
+    meanDistanceAu: 0.723,
+    orbitalPeriodDays: 224.7,
+    orbitalPeriodLabel: '224.7 days',
+    diameterKm: 12_104,
+    rotationPeriodLabel: '243.0 d (retrograde)',
+    axialTiltDeg: 177.36,
+    moonsCount: 0,
+    description:
+      'Earth’s near-twin in size shrouded in dense sulfuric-acid cloud decks that reflect most incoming sunlight and drive a runaway greenhouse atmosphere.',
+    displayOrbitRadius: 17.5,
+    displayRadius: 0.92,
+    accentColor: '#e6c891',
+  },
+  earth: {
+    id: 'earth',
+    name: 'Earth',
+    category: 'Terrestrial Planet',
+    meanDistanceAu: 1.0,
+    orbitalPeriodDays: 365.256,
+    orbitalPeriodLabel: '365.26 days',
+    diameterKm: 12_742,
+    rotationPeriodLabel: '23h 56m 04s',
+    axialTiltDeg: 23.44,
+    moonsCount: 1,
+    description:
+      'Oceanic terrestrial world with liquid water, dynamic cloud systems, protective magnetosphere, and thousands of live human radio broadcasts.',
+    displayOrbitRadius: 24.5,
+    displayRadius: 1.0,
+    accentColor: '#20efad',
+  },
+  moon: {
+    id: 'moon',
+    name: 'The Moon',
+    category: 'Natural Satellite',
+    meanDistanceAu: 1.0,
+    orbitalPeriodDays: 27.32,
+    orbitalPeriodLabel: '27.3 days (sidereal)',
+    diameterKm: 3474,
+    rotationPeriodLabel: '27.3 d (tidally locked)',
+    axialTiltDeg: 6.68,
+    moonsCount: 0,
+    description:
+      'Earth’s natural satellite; its changing phases emerge directly from the real-time Sun–Earth–Moon orbital geometry.',
+    displayOrbitRadius: 4.85,
+    displayRadius: 0.27,
+    accentColor: '#cfd8e3',
+  },
+  mars: {
+    id: 'mars',
+    name: 'Mars',
+    category: 'Terrestrial Planet',
+    meanDistanceAu: 1.524,
+    orbitalPeriodDays: 686.98,
+    orbitalPeriodLabel: '687.0 days (1.88 yr)',
+    diameterKm: 6779,
+    rotationPeriodLabel: '24h 37m',
+    axialTiltDeg: 25.19,
+    moonsCount: 2,
+    description:
+      'Iron-oxide desert world hosting Olympus Mons, Valles Marineris, polar ice caps, and a thin carbon-dioxide atmosphere.',
+    displayOrbitRadius: 32.5,
+    displayRadius: 0.56,
+    accentColor: '#d9764a',
+  },
+  jupiter: {
+    id: 'jupiter',
+    name: 'Jupiter',
+    category: 'Gas Giant',
+    meanDistanceAu: 5.204,
+    orbitalPeriodDays: 4332.59,
+    orbitalPeriodLabel: '11.86 years',
+    diameterKm: 139_820,
+    rotationPeriodLabel: '9h 55m',
+    axialTiltDeg: 3.13,
+    moonsCount: 95,
+    description:
+      'Largest planet in the Solar System, banded by turbulent ammonia jet streams and the centuries-old Great Red Spot anticyclone.',
+    displayOrbitRadius: 47.0,
+    displayRadius: 2.35,
+    accentColor: '#d9ae84',
+  },
+  saturn: {
+    id: 'saturn',
+    name: 'Saturn',
+    category: 'Gas Giant',
+    meanDistanceAu: 9.582,
+    orbitalPeriodDays: 10_759.22,
+    orbitalPeriodLabel: '29.45 years',
+    diameterKm: 116_460,
+    rotationPeriodLabel: '10h 33m',
+    axialTiltDeg: 26.73,
+    moonsCount: 146,
+    description:
+      'Pale-gold gas giant encircled by an expansive ice-and-rock ring system tilted at 26.7°, split by the prominent Cassini Division.',
+    displayOrbitRadius: 62.0,
+    displayRadius: 1.95,
+    accentColor: '#e4cc98',
+  },
+  uranus: {
+    id: 'uranus',
+    name: 'Uranus',
+    category: 'Ice Giant',
+    meanDistanceAu: 19.218,
+    orbitalPeriodDays: 30_688.5,
+    orbitalPeriodLabel: '84.02 years',
+    diameterKm: 50_724,
+    rotationPeriodLabel: '17h 14m (retrograde)',
+    axialTiltDeg: 97.77,
+    moonsCount: 28,
+    description:
+      'Cyan methane-tinted ice giant rotating nearly sideways with a 97.8° axial tilt and a delicate system of faint dark rings.',
+    displayOrbitRadius: 76.5,
+    displayRadius: 1.32,
+    accentColor: '#8be0ec',
+  },
+  neptune: {
+    id: 'neptune',
+    name: 'Neptune',
+    category: 'Ice Giant',
+    meanDistanceAu: 30.11,
+    orbitalPeriodDays: 60_182,
+    orbitalPeriodLabel: '164.8 years',
+    diameterKm: 49_244,
+    rotationPeriodLabel: '16h 06m',
+    axialTiltDeg: 28.32,
+    moonsCount: 16,
+    description:
+      'Outermost major planet—a deep azure ice giant swept by the fastest supersonic winds in the Solar System.',
+    displayOrbitRadius: 90.0,
+    displayRadius: 1.28,
+    accentColor: '#4c7ef0',
+  },
+}
+
+export const PLANET_ORDER: Array<Exclude<CelestialBodyId, 'sun' | 'moon'>> = [
+  'mercury',
+  'venus',
+  'earth',
+  'mars',
+  'jupiter',
+  'saturn',
+  'uranus',
+  'neptune',
+]
+
+export const AU_TO_MILLION_KM = 149.5978707

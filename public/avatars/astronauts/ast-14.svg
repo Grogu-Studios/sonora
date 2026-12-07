@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Amara Okafor">
+
+  <defs>
+    <radialGradient id="bg" cx="118%" cy="117%" r="85%">
+      <stop offset="0%" stop-color="#143949"/>
+      <stop offset="100%" stop-color="#08151d"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#f7c948" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#20efad" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#08151d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7c948" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#20efad" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#f7c948" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="visorG" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#20efad"/>
+      <stop offset="55%" stop-color="#f7c948"/>
+      <stop offset="100%" stop-color="#08151d"/>
+    </linearGradient>
+    <linearGradient id="bodyG" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#e2d7c2"/>
+      <stop offset="100%" stop-color="#143949"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="28" fill="url(#bg)"/>
+  <circle cx="128" cy="122" r="106" fill="url(#halo)"/>
+  <circle cx="18.9" cy="59.9" r="1.03" fill="#f7c948" opacity="0.79"/><circle cx="34.7" cy="124.1" r="1.05" fill="#e9f7ff" opacity="0.90"/><circle cx="51.0" cy="48.5" r="1.60" fill="#e9f7ff" opacity="0.88"/><circle cx="113.8" cy="163.7" r="1.98" fill="#e9f7ff" opacity="0.65"/><circle cx="232.2" cy="184.6" r="0.99" fill="#e9f7ff" opacity="0.57"/><circle cx="117.0" cy="124.7" r="1.94" fill="#f7c948" opacity="0.31"/><circle cx="176.0" cy="58.8" r="0.69" fill="#e9f7ff" opacity="0.89"/><circle cx="72.8" cy="70.2" r="1.59" fill="#e9f7ff" opacity="0.66"/><circle cx="29.8" cy="50.2" r="1.95" fill="#e9f7ff" opacity="0.63"/><circle cx="135.3" cy="18.4" r="1.91" fill="#e9f7ff" opacity="0.39"/><circle cx="169.7" cy="160.7" r="1.84" fill="#f7c948" opacity="0.65"/><circle cx="198.6" cy="16.5" r="1.61" fill="#e9f7ff" opacity="0.84"/><circle cx="154.5" cy="95.3" r="0.94" fill="#e9f7ff" opacity="0.40"/><circle cx="163.9" cy="132.9" r="1.84" fill="#e9f7ff" opacity="0.44"/><circle cx="189.3" cy="19.3" r="1.76" fill="#e9f7ff" opacity="0.28"/><circle cx="162.8" cy="175.1" r="1.71" fill="#f7c948" opacity="0.87"/><circle cx="224.8" cy="92.8" r="1.85" fill="#e9f7ff" opacity="0.86"/><circle cx="41.0" cy="85.0" r="1.03" fill="#e9f7ff" opacity="0.89"/>
+  <circle cx="128" cy="128" r="112" fill="none" stroke="#f7c948" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 7"/>
+  
+<path d="M40 256 C46 196 80 176 128 176 C176 176 210 196 216 256 Z" fill="url(#bodyG)" stroke="#f7c948" stroke-opacity="0.45" stroke-width="2"/><ellipse cx="128" cy="180" rx="50" ry="13" fill="#143949" stroke="#f7c948" stroke-width="2.5"/><ellipse cx="128" cy="179" rx="41" ry="8" fill="#08151d"/><path d="M188 86 Q214 114 188 142" fill="none" stroke="#f7c948" stroke-width="3.5"/><circle cx="206" cy="114" r="4" fill="#20efad"/><path d="M68 134 L72 78 L104 52 L152 52 L184 78 L188 134 L164 176 L92 176 Z" fill="url(#bodyG)" stroke="#f7c948" stroke-width="2.2"/><path d="M78 112 C78 82 100 72 128 72 C156 72 178 82 178 112 C178 144 156 156 128 156 C100 156 78 144 78 112 Z" fill="url(#visorG)" stroke="#20efad" stroke-width="2"/><path d="M94 92 Q114 80 144 86" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.45"/><circle cx="152" cy="96" r="3" fill="#ffffff" opacity="0.5"/><rect x="108" y="212" width="40" height="22" rx="6" fill="#08151d" stroke="#f7c948" stroke-width="1.6"/><circle cx="118" cy="223" r="3" fill="#20efad"/><line x1="126" y1="220" x2="142" y2="220" stroke="#f7c948" stroke-width="2"/><line x1="126" y1="226" x2="138" y2="226" stroke="#e2d7c2" stroke-width="2" opacity="0.7"/>
+<rect x="3" y="3" width="250" height="250" rx="26" fill="none" stroke="url(#rim)" stroke-width="2.4"/>
+</svg>
