@@ -81,7 +81,11 @@ import type {
   StationCluster,
   UserPreferences,
 } from './core/types'
-import { isWebGLAvailable, prefersReducedMotion } from './utils/webgl'
+import {
+  isSoftwareWebGL,
+  isWebGLAvailable,
+  prefersReducedMotion,
+} from './utils/webgl'
 
 const LazyGlobe3D = lazy(() =>
   import('./components/Globe3D').then((m) => ({ default: m.Globe3D })),
@@ -179,6 +183,9 @@ export default function App() {
     const saved = libraryStore.getPreferences()
     if (!isWebGLAvailable()) {
       return { ...saved, viewMode: '2d' }
+    }
+    if (!libraryStore.hasSavedPreferences() && isSoftwareWebGL()) {
+      return { ...saved, graphicsProfile: 'performance' }
     }
     return saved
   })
@@ -340,11 +347,29 @@ export default function App() {
     }
   }, [explorerStorage, listeningEngine])
 
+  const isPlanetMode = orbitalPhase === 'planet'
+  const welcomeBackVisible =
+    explorerReady &&
+    showWelcomeBack &&
+    !showOnboarding &&
+    !showBoot &&
+    isPlanetMode
+
   useEffect(() => {
-    if (!showWelcomeBack) return
-    const timer = window.setTimeout(() => setShowWelcomeBack(false), 4800)
+    if (!welcomeBackVisible) return
+    const timer = window.setTimeout(() => setShowWelcomeBack(false), 5200)
     return () => window.clearTimeout(timer)
-  }, [showWelcomeBack])
+  }, [welcomeBackVisible])
+
+  // Preload lazy Explorer & Guardian modal bundles when browser is idle after initial boot
+  useEffect(() => {
+    if (!explorerReady || showOnboarding) return
+    const timer = window.setTimeout(() => {
+      void import('./explorer/ExplorerProfileTerminal')
+      void import('./guardian/GuardianCentre')
+    }, 250)
+    return () => window.clearTimeout(timer)
+  }, [explorerReady, showOnboarding])
 
   useEffect(() => {
     if (!unlockedToast) return
@@ -773,7 +798,11 @@ export default function App() {
       await explorerStorage.saveProfile(nextProfile)
       setExplorerProfile(nextProfile)
       setShowBoot(false)
-      await new Promise((resolve) => window.setTimeout(resolve, 1100))
+      // Wait for at least two painted frames before starting the dismissal countdown
+      await new Promise<void>((resolve) =>
+        requestAnimationFrame(() => requestAnimationFrame(() => resolve())),
+      )
+      await new Promise<void>((resolve) => window.setTimeout(resolve, 1250))
       setShowOnboarding(false)
     },
     [explorerStorage],
@@ -1094,9 +1123,9 @@ export default function App() {
   }, [playback.station, selectedStation])
 
   const effectiveViewMode = webglAvailable ? prefs.viewMode : '2d'
-  const isPlanetMode = orbitalPhase === 'planet'
   const isTransitioningOrbit =
     orbitalPhase === 'entering' || orbitalPhase === 'exiting'
+  const isModalPaused = showOnboarding || profileOpen || guardianOpen
 
   return (
     <div className="sonora-viewport">
@@ -1143,6 +1172,7 @@ export default function App() {
               graphicsProfile={prefs.graphicsProfile}
               adaptiveResolution={prefs.adaptiveResolution}
               showPerfHud={prefs.showPerfHud}
+              paused={isModalPaused}
               orbitalPhase={orbitalPhase}
               onSelectCluster={handleSelectCluster}
               onSelectCelestialBody={(id) => {
@@ -1558,13 +1588,7 @@ export default function App() {
       {/* Returning Explorer Greeting */}
       <WelcomeBackBanner
         profile={explorerProfile}
-        visible={
-          explorerReady &&
-          showWelcomeBack &&
-          !showOnboarding &&
-          !showBoot &&
-          isPlanetMode
-        }
+        visible={welcomeBackVisible}
         onDismiss={() => setShowWelcomeBack(false)}
         onOpenProfile={() => {
           setShowWelcomeBack(false)

@@ -42,7 +42,7 @@ import {
   createSonoraSatellite,
   type SonoraSatelliteHandle,
 } from '../satellite/sonoraSatellite3D'
-import { prefersReducedMotion } from '../utils/webgl'
+import { isSoftwareRendererName, prefersReducedMotion } from '../utils/webgl'
 
 export type OrbitalViewPhase = 'planet' | 'entering' | 'cabin' | 'exiting'
 
@@ -84,6 +84,7 @@ interface Globe3DProps {
   graphicsProfile: GraphicsProfile
   adaptiveResolution: boolean
   showPerfHud: boolean
+  paused?: boolean
   orbitalPhase: OrbitalViewPhase
   onSelectCluster: (cluster: StationCluster) => void
   onSelectCelestialBody?: (id: CelestialBodyId | null) => void
@@ -490,6 +491,21 @@ function createFallbackTexture(): THREE.DataTexture {
   return tex
 }
 
+function computeRenderPixelRatio(
+  width: number,
+  height: number,
+  nativeDpr: number,
+  maxDpr: number,
+  isSoftwareRenderer: boolean,
+): number {
+  const base = Math.min(nativeDpr, maxDpr)
+  if (!isSoftwareRenderer) return base
+  // Bound CPU software rasterization framebuffer size (especially at QHD/4K or high-DPR mobile)
+  const area = Math.max(1, width * height)
+  const pixelBudgetDpr = Math.sqrt(800_000 / area)
+  return Math.max(0.32, Number(Math.min(base, 1.0, pixelBudgetDpr).toFixed(2)))
+}
+
 function readGpuRenderer(renderer: THREE.WebGLRenderer): string {
   try {
     const gl = renderer.getContext()
@@ -525,6 +541,7 @@ export const Globe3D = memo(
       graphicsProfile,
       adaptiveResolution,
       showPerfHud,
+      paused = false,
       orbitalPhase,
       onSelectCluster,
       onSelectCelestialBody,
@@ -578,6 +595,7 @@ export const Globe3D = memo(
       graphicsProfile,
       adaptiveResolution,
       showPerfHud,
+      paused,
       totalSignals,
       orbitalPhase,
     })
@@ -591,6 +609,7 @@ export const Globe3D = memo(
       graphicsProfile,
       adaptiveResolution,
       showPerfHud,
+      paused,
       totalSignals,
       orbitalPhase,
     }
@@ -604,6 +623,10 @@ export const Globe3D = memo(
     const satelliteRef = useRef<SonoraSatelliteHandle | null>(null)
     const cosmosRef = useRef<SolarSystem3DHandle | null>(null)
     const effectiveDprRef = useRef<number>(1)
+    const isSoftwareRendererRef = useRef<boolean>(false)
+    const appliedProfileRef = useRef<GraphicsProfile | null>(null)
+    const resumeLoopRef = useRef<(() => void) | null>(null)
+    const paintOnceRef = useRef<(() => void) | null>(null)
 
     const timeControllerRef = useRef<AstronomicalTimeController>(
       new AstronomicalTimeController(),
@@ -901,7 +924,9 @@ export const Globe3D = memo(
       const existing = textureCacheRef.current.get(key)
       if (existing) {
         existing.anisotropy = aniso
-        existing.needsUpdate = true
+        if (existing.image) {
+          existing.needsUpdate = true
+        }
         onLoad?.()
         return existing
       }
@@ -934,14 +959,23 @@ export const Globe3D = memo(
 
       rendererRef.current = renderer
       const gpuName = readGpuRenderer(renderer)
+      const isSoftwareRenderer = isSoftwareRendererName(gpuName)
+      isSoftwareRendererRef.current = isSoftwareRenderer
       const hwMaxAniso = renderer.capabilities.getMaxAnisotropy()
-      const initialSpec = PROFILE_SPECS[settingsRef.current.graphicsProfile]
+      const initialProfile = settingsRef.current.graphicsProfile
+      appliedProfileRef.current = initialProfile
+      const initialSpec = PROFILE_SPECS[initialProfile]
       const nativeDpr = window.devicePixelRatio || 1
-      const initDpr = Math.min(nativeDpr, initialSpec.maxDpr)
-      effectiveDprRef.current = initDpr
-
       const width = container.clientWidth || window.innerWidth
       const height = container.clientHeight || window.innerHeight
+      const initDpr = computeRenderPixelRatio(
+        width,
+        height,
+        nativeDpr,
+        initialSpec.maxDpr,
+        isSoftwareRenderer,
+      )
+      effectiveDprRef.current = initDpr
       renderer.setPixelRatio(initDpr)
       renderer.setSize(width, height)
       renderer.toneMapping = THREE.ACESFilmicToneMapping
@@ -1014,16 +1048,23 @@ export const Globe3D = memo(
       const onTexLoaded = () => {
         loadedCount++
         if (loadedCount >= 2) notifyReady()
+        paintOnceRef.current?.()
       }
       const readyFallbackTimer = setTimeout(notifyReady, 1300)
 
       const dayMap = loadCachedTexture(loader, initialSpec.dayTex, true, aniso, onTexLoaded)
       const nightMap = loadCachedTexture(loader, initialSpec.nightTex, true, aniso, onTexLoaded)
-      const specMap = loadCachedTexture(loader, initialSpec.specTex, false, aniso)
+      const specMap = loadCachedTexture(loader, initialSpec.specTex, false, aniso, () =>
+        paintOnceRef.current?.(),
+      )
       const elevMap = initialSpec.elevTex
-        ? loadCachedTexture(loader, initialSpec.elevTex, false, aniso)
+        ? loadCachedTexture(loader, initialSpec.elevTex, false, aniso, () =>
+            paintOnceRef.current?.(),
+          )
         : fallbackTex
-      const cloudsMap = loadCachedTexture(loader, initialSpec.cloudsTex, false, aniso)
+      const cloudsMap = loadCachedTexture(loader, initialSpec.cloudsTex, false, aniso, () =>
+        paintOnceRef.current?.(),
+      )
 
       const earthUniforms = {
         uDayMap: { value: dayMap },
@@ -1360,8 +1401,21 @@ export const Globe3D = memo(
         const h = container.clientHeight || window.innerHeight
         camera.aspect = w / h
         camera.updateProjectionMatrix()
+        const spec = PROFILE_SPECS[settingsRef.current.graphicsProfile]
+        const nextDpr = computeRenderPixelRatio(
+          w,
+          h,
+          window.devicePixelRatio || 1,
+          spec.maxDpr,
+          isSoftwareRenderer,
+        )
+        if (Math.abs(nextDpr - effectiveDprRef.current) >= 0.02) {
+          effectiveDprRef.current = nextDpr
+          renderer.setPixelRatio(nextDpr)
+        }
         renderer.setSize(w, h)
         cachedRect = renderer.domElement.getBoundingClientRect()
+        paintOnceRef.current?.()
       })
       resizeObserver.observe(container)
 
@@ -1378,6 +1432,7 @@ export const Globe3D = memo(
       let frameIdx = 0
       let frameCount = 0
       let lastFrameTs = performance.now()
+      let lastRenderTs = 0
       let lastPerfPublishTs = lastFrameTs
       let lastCosmosPublishTs = lastFrameTs
       let lastEphemerisCalcTs = lastFrameTs
@@ -1386,10 +1441,31 @@ export const Globe3D = memo(
       let elapsedSec = 0
       let animFrameId = 0
       let isPausedHidden = document.hidden
+      let hasRenderedInitialFrame = false
+      let singleFrameQueued = false
+      let isDisposed = false
+      let isContextLost = false
 
       const tick = (now: number) => {
-        if (isPausedHidden) return
+        if (isPausedHidden || isDisposed || isContextLost) {
+          animFrameId = 0
+          return
+        }
+        if (hasRenderedInitialFrame && settingsRef.current.paused) {
+          animFrameId = 0
+          return
+        }
         animFrameId = requestAnimationFrame(tick)
+
+        // Yield main thread between frames when running on CPU software WebGL (e.g. SwiftShader)
+        if (
+          isSoftwareRenderer &&
+          hasRenderedInitialFrame &&
+          now - lastRenderTs < 55
+        ) {
+          return
+        }
+        lastRenderTs = now
 
         const rawDtMs = now - lastFrameTs
         lastFrameTs = now
@@ -1563,6 +1639,7 @@ export const Globe3D = memo(
         })
 
         renderer.render(scene, camera)
+        hasRenderedInitialFrame = true
 
         // Publish throttled Cosmos UI snapshot ONLY when zone changes or while zoomed into space!
         const zoneChanged = zone !== lastZone
@@ -1593,20 +1670,24 @@ export const Globe3D = memo(
 
         if (
           settingsRef.current.adaptiveResolution &&
-          frameCount >= 40 &&
-          now - lastAdaptiveCheckTs >= 1600
+          frameCount >= 20 &&
+          now - lastAdaptiveCheckTs >= 1400
         ) {
           lastAdaptiveCheckTs = now
           let sum = 0
           for (let i = 0; i < frameCount; i++) sum += frameTimes[i]
           const avgMs = sum / frameCount
-          const targetMax = Math.min(
+          const targetMax = computeRenderPixelRatio(
+            cachedRect.width || window.innerWidth,
+            cachedRect.height || window.innerHeight,
             window.devicePixelRatio || 1,
             PROFILE_SPECS[settingsRef.current.graphicsProfile].maxDpr,
+            isSoftwareRenderer,
           )
+          const minDpr = isSoftwareRenderer ? 0.32 : 0.75
           let nextDpr = effectiveDprRef.current
-          if (avgMs > 18.5 && nextDpr > 0.75) {
-            nextDpr = Math.max(0.75, Number((nextDpr - 0.15).toFixed(2)))
+          if (avgMs > 18.5 && nextDpr > minDpr) {
+            nextDpr = Math.max(minDpr, Number((nextDpr - 0.15).toFixed(2)))
           } else if (avgMs < 9.5 && nextDpr < targetMax) {
             nextDpr = Math.min(targetMax, Number((nextDpr + 0.1).toFixed(2)))
           }
@@ -1653,47 +1734,87 @@ export const Globe3D = memo(
         }
       }
 
-      let isContextLost = false
+      const scheduleLoopIfActive = () => {
+        if (
+          animFrameId === 0 &&
+          !isPausedHidden &&
+          !isContextLost &&
+          !isDisposed &&
+          (!hasRenderedInitialFrame || !settingsRef.current.paused)
+        ) {
+          lastFrameTs = performance.now()
+          animFrameId = requestAnimationFrame(tick)
+        }
+      }
+
+      resumeLoopRef.current = scheduleLoopIfActive
+      paintOnceRef.current = () => {
+        if (
+          animFrameId !== 0 ||
+          singleFrameQueued ||
+          isPausedHidden ||
+          isContextLost ||
+          isDisposed
+        ) {
+          return
+        }
+        singleFrameQueued = true
+        requestAnimationFrame(() => {
+          singleFrameQueued = false
+          if (!isPausedHidden && !isContextLost && !isDisposed) {
+            cosmos.update({
+              snapshot: ephemerisRef.current,
+              camera,
+              cameraDistance: camera.position.length(),
+              elapsedSec,
+              deltaSec: 0,
+              showOrbits: settingsRef.current.showOrbits,
+              profile: settingsRef.current.graphicsProfile,
+              reducedMotion,
+            })
+            renderer.render(scene, camera)
+            hasRenderedInitialFrame = true
+          }
+        })
+      }
 
       const handleContextLost = (e: Event) => {
         e.preventDefault()
         isContextLost = true
         setContextLost(true)
         cancelAnimationFrame(animFrameId)
+        animFrameId = 0
       }
 
       const handleContextRestored = () => {
         isContextLost = false
         setContextLost(false)
-        lastFrameTs = performance.now()
-        if (!isPausedHidden) {
-          animFrameId = requestAnimationFrame(tick)
-        }
+        scheduleLoopIfActive()
       }
 
       const handleVisibilityChange = () => {
         if (document.hidden) {
           isPausedHidden = true
           cancelAnimationFrame(animFrameId)
+          animFrameId = 0
         } else {
           isPausedHidden = false
-          lastFrameTs = performance.now()
-          if (!isContextLost) {
-            animFrameId = requestAnimationFrame(tick)
-          }
+          scheduleLoopIfActive()
         }
       }
 
       renderer.domElement.addEventListener('webglcontextlost', handleContextLost, false)
       renderer.domElement.addEventListener('webglcontextrestored', handleContextRestored, false)
       document.addEventListener('visibilitychange', handleVisibilityChange)
-      if (!isPausedHidden) {
-        animFrameId = requestAnimationFrame(tick)
-      }
+      scheduleLoopIfActive()
 
       return () => {
+        isDisposed = true
+        resumeLoopRef.current = null
+        paintOnceRef.current = null
         clearTimeout(readyFallbackTimer)
         cancelAnimationFrame(animFrameId)
+        animFrameId = 0
         renderer.domElement.removeEventListener('webglcontextlost', handleContextLost)
         renderer.domElement.removeEventListener('webglcontextrestored', handleContextRestored)
         document.removeEventListener('visibilitychange', handleVisibilityChange)
@@ -1722,6 +1843,11 @@ export const Globe3D = memo(
         }
         textureCacheRef.current.clear()
         fallbackTex.dispose()
+        try {
+          renderer.getContext()?.getExtension('WEBGL_lose_context')?.loseContext()
+        } catch {
+          // Ignore extension unavailability on cleanup
+        }
         renderer.dispose()
         rendererRef.current = null
         if (renderer.domElement.parentNode === container) {
@@ -1730,31 +1856,58 @@ export const Globe3D = memo(
       }
     }, [onReady, onWebGLError, reducedMotion])
 
+    useEffect(() => {
+      if (!paused) {
+        resumeLoopRef.current?.()
+      }
+    }, [paused])
+
     // Live-swap Graphics Profile (ULTRA / BALANCED / PERFORMANCE)
     useEffect(() => {
+      if (appliedProfileRef.current === graphicsProfile) return
       const renderer = rendererRef.current
       const earthUniforms = earthUniformsRef.current
       const cloudsUniforms = cloudsUniformsRef.current
       if (!renderer || !earthUniforms || !cloudsUniforms) return
+      appliedProfileRef.current = graphicsProfile
 
       const spec = PROFILE_SPECS[graphicsProfile]
       const hwMaxAniso = renderer.capabilities.getMaxAnisotropy()
       const aniso = Math.min(hwMaxAniso, spec.maxAniso)
-      const targetDpr = Math.min(window.devicePixelRatio || 1, spec.maxDpr)
+      const container = mountRef.current
+      const w = container?.clientWidth || window.innerWidth
+      const h = container?.clientHeight || window.innerHeight
+      const targetDpr = computeRenderPixelRatio(
+        w,
+        h,
+        window.devicePixelRatio || 1,
+        spec.maxDpr,
+        isSoftwareRendererRef.current,
+      )
       effectiveDprRef.current = targetDpr
       renderer.setPixelRatio(targetDpr)
 
       const loader = new THREE.TextureLoader()
-      const cloudsTex = loadCachedTexture(loader, spec.cloudsTex, false, aniso)
-      earthUniforms.uDayMap.value = loadCachedTexture(loader, spec.dayTex, true, aniso)
-      earthUniforms.uNightMap.value = loadCachedTexture(loader, spec.nightTex, true, aniso)
-      earthUniforms.uSpecularMap.value = loadCachedTexture(loader, spec.specTex, false, aniso)
+      const cloudsTex = loadCachedTexture(loader, spec.cloudsTex, false, aniso, () =>
+        paintOnceRef.current?.(),
+      )
+      earthUniforms.uDayMap.value = loadCachedTexture(loader, spec.dayTex, true, aniso, () =>
+        paintOnceRef.current?.(),
+      )
+      earthUniforms.uNightMap.value = loadCachedTexture(loader, spec.nightTex, true, aniso, () =>
+        paintOnceRef.current?.(),
+      )
+      earthUniforms.uSpecularMap.value = loadCachedTexture(loader, spec.specTex, false, aniso, () =>
+        paintOnceRef.current?.(),
+      )
       earthUniforms.uCloudsMap.value = cloudsTex
       if (spec.elevTex) {
-        earthUniforms.uElevMap.value = loadCachedTexture(loader, spec.elevTex, false, aniso)
+        earthUniforms.uElevMap.value = loadCachedTexture(loader, spec.elevTex, false, aniso, () =>
+          paintOnceRef.current?.(),
+        )
       }
       earthUniforms.uBumpStrength.value = spec.bumpStrength
-      earthUniforms.uCloudShadowStrength.value = showClouds
+      earthUniforms.uCloudShadowStrength.value = settingsRef.current.showClouds
         ? spec.cloudShadowStrength
         : 0.0
       earthUniforms.uIs4kNight.value = spec.is4kNight ? 1.0 : 0.0
@@ -1778,7 +1931,8 @@ export const Globe3D = memo(
         )
         oldGeo.dispose()
       }
-    }, [graphicsProfile, showClouds])
+      paintOnceRef.current?.()
+    }, [graphicsProfile])
 
     useEffect(() => {
       const mixVal = dayNightLighting ? 1.0 : 0.0
