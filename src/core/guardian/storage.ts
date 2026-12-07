@@ -171,8 +171,25 @@ export class ExplorerStorage {
         const tx = this.db!.transaction(storeName, mode)
         const store = tx.objectStore(storeName)
         const req = op(store)
-        req.onsuccess = () => resolve(req.result)
-        req.onerror = () => reject(req.error)
+        let reqResult: T | undefined
+        let hasResult = false
+        req.onsuccess = () => {
+          reqResult = req.result
+          hasResult = true
+          if (mode === 'readonly') {
+            resolve(req.result)
+          }
+        }
+        req.onerror = () => reject(req.error ?? new Error('IndexedDB request failed'))
+        if (mode !== 'readonly') {
+          tx.oncomplete = () => {
+            resolve((hasResult ? reqResult : undefined) as T)
+          }
+          tx.onerror = () =>
+            reject(tx.error ?? new Error('IndexedDB transaction failed'))
+          tx.onabort = () =>
+            reject(tx.error ?? new Error('IndexedDB transaction aborted'))
+        }
       })
     } catch (err) {
       this.lastError =
@@ -187,8 +204,12 @@ export class ExplorerStorage {
       await new Promise<void>((resolve, reject) => {
         const tx = this.db!.transaction(storeName, 'readwrite')
         const req = tx.objectStore(storeName).clear()
-        req.onsuccess = () => resolve()
-        req.onerror = () => reject(req.error)
+        req.onerror = () => reject(req.error ?? new Error('Failed clearing IndexedDB store'))
+        tx.oncomplete = () => resolve()
+        tx.onerror = () =>
+          reject(tx.error ?? new Error('Failed clearing IndexedDB store'))
+        tx.onabort = () =>
+          reject(tx.error ?? new Error('IndexedDB clear transaction aborted'))
       })
     } catch (err) {
       this.lastError =

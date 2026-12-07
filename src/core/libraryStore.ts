@@ -95,6 +95,14 @@ export class LibraryStore {
     return []
   }
 
+  hasSavedPreferences(): boolean {
+    try {
+      return this.storage.getItem(KEYS.preferences) !== null
+    } catch {
+      return false
+    }
+  }
+
   getPreferences(): UserPreferences {
     const saved = this.readJson<Partial<UserPreferences>>(KEYS.preferences, {})
     return { ...DEFAULT_PREFERENCES, ...saved }
